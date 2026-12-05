@@ -1,0 +1,4 @@
+# Only send what the image needs (keeps source/ and reviews/ out of the build context).
+*
+!cv-website/
+!deploy/nginx/

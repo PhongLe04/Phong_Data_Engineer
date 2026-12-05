@@ -1,0 +1,12 @@
+# Run:  docker compose -f deploy/docker-compose.yml up -d --build
+# Open: http://localhost/  and  http://localhost/CV/
+services:
+  cv-website:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: cv-website:latest
+    container_name: cv-website
+    ports:
+      - "80:80"
+    restart: unless-stopped
